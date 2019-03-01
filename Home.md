@@ -1,6 +1,7 @@
 Welcome to the ftreap wiki!
 
 TO DO
+- [ ] Treap structure information.
 - [ ] PasDoc comments.
 - [ ] Exceptions.
 - [ ] Unit testing.
