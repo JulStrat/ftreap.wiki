@@ -7,7 +7,7 @@ TO DO
 - [ ] Unit testing.
 - [ ] On line problems testing.
 
-Testing on [HackerEarth](https://www.hackerearth.com/) - problem [Monk and his Friends](https://www.hackerearth.com/practice/data-structures/trees/binary-search-tree/practice-problems/algorithm/monk-and-his-friends/) - time 9.3s:smile:
+Testing on [HackerEarth](https://www.hackerearth.com/) - problem [Monk and his Friends](https://www.hackerearth.com/practice/data-structures/trees/binary-search-tree/practice-problems/algorithm/monk-and-his-friends/) hashing problem but it's good for testing - time 9.3s:smile:
 
 Added some test cases.
 
