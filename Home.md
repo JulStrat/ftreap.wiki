@@ -1,6 +1,7 @@
 Welcome to the ftreap wiki!
 
 TO DO
+- [ ] Meld iterative version.
 - [ ] Treap structure information.
 - [ ] PasDoc comments.
 - [ ] Exceptions.
