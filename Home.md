@@ -1,7 +1,7 @@
 Welcome to the ftreap wiki!
 
 TO DO
-- [ ] Meld iterative version.
+- [ ] Delphi variant.
 - [ ] Treap structure information.
 - [ ] PasDoc comments.
 - [ ] Exceptions.
