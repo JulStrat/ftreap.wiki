@@ -1,6 +1,7 @@
 Welcome to the ftreap wiki!
 
 TO DO
+- [ ] Implicit treap, lazy operations.
 - [ ] Delphi variant.
 - [ ] Treap structure information.
 - [ ] PasDoc comments.
